@@ -121,7 +121,8 @@ const options = {
       },
     },
   },
-  apis: ['./src/routes/*.ts'], // Pour le chemin vers tous mes fchiers APIS
+  apis: ['./dist/routes/*.js'],
+ 
 };
 
 export const swaggerSpec = swaggerJsdoc(options);
