@@ -37,7 +37,9 @@ app.use('/api-docs', swaggerUi.serve, swaggerUi.setup(swaggerSpec, {
 app.get('/', (req, res) => {
   res.send(`
     <h1> API Todo fonctionne !</h1>
-    <p> Documentation Swagger : <a href="/api-docs">/api-docs</a></p>
+    <p> Documentation Swagger : 
+      <a href="/api-docs">/api-docs</a>
+    </p>
   `);
 });
 

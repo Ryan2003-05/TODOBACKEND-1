@@ -13,15 +13,13 @@ const options = {
       },
     },
     servers: [
-      {
-        url: 'http://localhost:5000',
-        description: 'Serveur de développement',
-      },
-      {
-        url: 'https://todobackend-1-5u6p.onrender.com',
-        description: 'Serveur de production',
-      },
-    ],
+   {
+    url: process.env.BASE_URL || 'http://localhost:5000',
+    description: 'Serveur API',
+   },
+ ],
+
+      
     tags: [
       {
         name: 'Todos',
