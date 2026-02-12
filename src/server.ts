@@ -15,7 +15,7 @@ const PORT = process.env.PORT || 5000;
 app.use(cors({
   origin: [
     'http://localhost:5173',
-    'https://todofrontend-1-u466.vercel.app/'
+    'https://todofrontend-1.vercel.app/'
   ],
   credentials: true
 }));
